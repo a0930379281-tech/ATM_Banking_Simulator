@@ -1,0 +1,1 @@
+Capture actual screenshots in Eclipse/JavaFX and place them in this directory. No screenshots are fabricated.
